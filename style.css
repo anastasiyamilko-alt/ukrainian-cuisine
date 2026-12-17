@@ -1,0 +1,155 @@
+/*Фон та шрифти сторінки*/
+body{background-color:#FFF8DC;
+    font-family:"Times New Roman", Times, serif;
+     color:#333333;
+     margin:20px;
+     padding:0;
+     line-height:1.6}
+h1{color:#8B0000;
+   text-align:center;
+   font-size:28px;
+   margin-bottom:20px}
+h2{color:#B22222;
+   border-bottom:2px solid #CD853F; /*Лінія під заголовком*/
+   padding-bottom:5px;
+   margin-top:25px}
+h3{color:#D2691E;
+   margin-top:15px}
+/*Абзаци та зображення*/
+p{text-align:justify; /*По ширині*/
+  margin-bottom:20px
+  color:#000000}
+img{border:3px solid #CD853F;
+    border-radius:8px;
+    display: block;
+    margin-left:auto;
+    margin-right:auto}
+/*Списки*/
+ul{list-style:upper-roman;
+   padding-left:25px}
+ol{padding-left:25px}
+li{margin-bottom:8px}
+/*Таблиці*/
+table{width:100%;
+      border-collapse:collapse;
+      margin:15px 0;
+      background-color:#FFFFFF}
+th, td{border:1px solid #CD853F;
+       padding:10px;
+       text-align:left}
+th{background-color:#D2691E;
+   color:#FFFFFF;
+   font-weight:bold}
+tr:nth-child(even){background-color:#FAF0E6}/*Чергування кольорів рядка*/
+/*Посилання*/
+a{color:#8B0000;
+  font-weight:bold;
+  text-decoration:none;
+  transition:color 0.3s ease}
+a:hover{color:#FF4500;
+        text-decoration:#FF4500}
+/*Шапка сайту*/
+.main-header{background-color:#8B0000;
+             color:#FFFFFF;
+             padding:20px 20px 0 20px;
+             text-align:center;
+             border-bottom:4px solid #CD853F;
+             border-radius:8px 8px 0 0;
+             margin-bottom:25px;}
+.header-title{font-size:26px;
+              font-weight:bold;
+              text-transform:uppercase;
+              color:#FFF8DC;
+              margin:0 0 6px 0;
+              text-align:center}
+.header-subtitle{font-size:14px;
+                 color:#F0E68C;
+                 margin-bottom:20px;
+                 font-style:italic;
+                 text-align:center}
+.nav-tabs{display:flex;
+          width:100%;
+          gap:8px;
+          box-sizing:border-box}
+.nav-tabs .tab{flex:1;
+               text-align:center;
+               background-color:#D2691E;
+               color:#FFFFFF;
+               text-decoration:none;
+               padding:12px 5px;
+               font-size:15px;
+               font-weight:bold;
+               border-radius:6px 6px 0 0;
+               border:1px solid #CD853F;
+               border-bottom:none;
+               box-sizing:border-box;
+               transition:background-color 0.2s ease}
+.nav-tabs .tab:hove{background-color:#CD853F;
+                    color:#FFFFFF;}
+.nav-tabs .tab.active{background-color:#FFF8DC;
+                      color:#8B0000;
+                      border-color:#CD853F;
+                      border-top:3px solid #8B0000}
+/*Форма опитування*/
+.form-container{background-color:#FFFFFF;
+                max-width:550px;
+                margin:30px auto;
+                padding:25px 30px;
+                border:2px solid #CD853F;
+                border-radius:12px;
+                box-shadow:0 4px 15px rgba(0, 0, 0, 0.1)}
+.form-title{color:#6B0000;
+            font-size:22px;
+            font-weight:bold;
+            text-align:center;
+            margin-bottom:20px;
+            padding-bottom:8px;
+            border-bottom:2px solid #D2691E}
+.form-group{margin-bottom:18px;
+             text-align:left}
+.form-group label{display:block;
+                   font-weight:bold;
+                   color: #333333;
+                   margin-bottom:6px;
+                   font-size:14px} 
+.form-group input[type="text"], 
+.form-group input[type="email"],
+.form-group select,
+.form-group textarea{width: 100%;
+                      padding: 10px 12px;
+                      border: 1px solid #CD853F;
+                      border-radius: 6px;
+                      font-size: 14px;
+                      font-family: inherit;
+                      box-sizing: border-box;
+                      background-color: #FAFAFA;
+                      transition: all 0.2s ease} 
+.form-group input:focus, 
+.form-group select:focus, 
+.form-group textarea:focus{border-color: #6B0000;
+                           outline: none;
+                           background-color: #FFFFFF;
+                           box-shadow: 0 0 6px rgba(107, 0, 0, 0.2)}
+.form-buttons{display: flex;
+              gap: 12px;
+              justify-content: center;
+              margin-top: 25px;}
+.btn-submit{background-color: #6B0000;
+            color: #FFFFFF;
+            border: none;
+            padding: 12px 25px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease}    
+.btn-submit:hover{background-color: #8B0000;}
+.btn-reset{background-color: #777777;
+           color: #FFFFFF;
+           border: none;
+           padding: 12px 20px;
+           font-size: 15px;
+           border-radius: 6px;
+           cursor: pointer;
+           transition: background-color 0.2s ease}
+.btn-reset:hover{background-color: #555555}                   
